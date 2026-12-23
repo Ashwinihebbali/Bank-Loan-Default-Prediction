@@ -5,7 +5,7 @@
 This project implements a **Logistic Regression model** to predict loan default status based on borrower and loan characteristics. The model is trained on historical bank loan data and can be used to classify new loan applications as likely to default or not default, helping financial institutions make informed lending decisions. 
 
 ## Project Description
-
+ 
 Bank loan default prediction is a critical business problem in credit risk management. This project develops a classification model that:
 - Analyzes customer and loan features
 - Identifies patterns associated with loan defaults
